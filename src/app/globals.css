@@ -2,26 +2,28 @@
 @tailwind components;
 @tailwind utilities;
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@media (prefers-color-scheme: dark) {
+@layer base {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --brand: #2563EB;
+    --brand-dark: #1d4ed8;
   }
-}
 
-body {
-  color: var(--foreground);
-  background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
+  html {
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+
+  body {
+    @apply bg-gray-50 text-gray-900 antialiased;
+  }
 }
 
 @layer utilities {
-  .text-balance {
-    text-wrap: balance;
-  }
+  .bg-brand { background-color: var(--brand); }
+  .bg-brand-dark { background-color: var(--brand-dark); }
+  .text-brand { color: var(--brand); }
+  .border-brand { border-color: var(--brand); }
+  .ring-brand { --tw-ring-color: var(--brand); }
+  .focus\:border-brand:focus { border-color: var(--brand); }
+  .focus\:ring-brand:focus { --tw-ring-color: var(--brand); }
+  .hover\:bg-brand-dark:hover { background-color: var(--brand-dark); }
 }

@@ -9,8 +9,11 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        background: "var(--background)",
-        foreground: "var(--foreground)",
+        brand: {
+          DEFAULT: '#2563EB',
+          dark: '#1d4ed8',
+          light: '#eff6ff',
+        },
       },
     },
   },
