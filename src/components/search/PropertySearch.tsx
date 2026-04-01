@@ -50,7 +50,7 @@ export function PropertySearch() {
       const picker = pickerRef.current
       if (!map || !marker || !picker) return
 
-      map.innerMap?.setOptions({ mapTypeControl: false })
+      map.innerMap?.setOptions({ mapTypeControl: true })
 
       picker.addEventListener('gmpx-placechange', () => {
         const place = picker.value
