@@ -76,13 +76,13 @@ export function PropertySearch() {
   }, [apiKey])
 
   return (
-    <div className="h-full w-full">
+    <div className="p-6">
       <gmp-map
         ref={mapRef}
         center="-25.2744,133.7751"
         zoom="4"
         map-id="DEMO_MAP_ID"
-        style={{ height: '100%', width: '100%' }}
+        style={{ height: '520px', width: '100%' }}
       >
         <div slot="control-block-start-inline-start" style={{ padding: '20px' }}>
           <gmpx-place-picker
