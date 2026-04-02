@@ -84,7 +84,7 @@ export function AddPropertyForm({ userId }: { userId: string }) {
       const marker = markerRef.current
       if (!picker || !map || !marker) return
 
-      map.innerMap?.setOptions({ mapTypeControl: false, streetViewControl: false, fullscreenControl: false, zoomControl: true })
+      map.innerMap?.setOptions({ mapTypeControl: true, streetViewControl: false, fullscreenControl: false, zoomControl: true })
 
       picker.addEventListener('gmpx-placechange', () => {
         const place = picker.value
